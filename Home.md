@@ -3,3 +3,4 @@ Welcome to the Podspecs wiki!
 [ReactiveSwift.xcframework.zip](https://github.com/user-attachments/files/16763445/ReactiveSwift.xcframework.zip)
 [ReactiveSwift.xcframework.zip](https://github.com/user-attachments/files/16763857/ReactiveSwift.xcframework.zip)
 [OKTracer.xcframework.zip](https://github.com/user-attachments/files/16763934/OKTracer.xcframework.zip)
+[ReactiveSwift.xcframework.zip](https://github.com/user-attachments/files/16763959/ReactiveSwift.xcframework.zip)
